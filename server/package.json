@@ -1,0 +1,17 @@
+{
+  "name": "dish-dashboard-server",
+  "version": "1.0.0",
+  "description": "Backend API for Dish Dashboard with real-time updates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0",
+    "sql.js": "^1.11.0"
+  }
+}
